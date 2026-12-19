@@ -1,0 +1,1 @@
+import{j as o}from"./index-Dg4EI2W7.js";function l({mensaje:r}){return o.jsx("p",{role:"alert",className:"rounded-xl border-l-4 border-alerta bg-alerta-light p-5 font-bold text-alerta",children:r})}function s(r){const[e,t,a]=r.split("-");return`${a}-${t}-${e}`}export{l as E,s as f};

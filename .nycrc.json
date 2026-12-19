@@ -1,0 +1,6 @@
+{
+  "report-dir": "coverage-e2e",
+  "reporter": ["text-summary", "text", "lcov"],
+  "include": ["src/**/*.{js,jsx}"],
+  "exclude": ["src/__tests__/**", "src/test/**"]
+}
